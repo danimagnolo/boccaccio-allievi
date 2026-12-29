@@ -1,0 +1,2 @@
+qr.js: qrcode-generator, Kazuhiko Arase, licenza MIT.
+Caratteri Grenze, Grenze Gotisch, Rosario e Literata: SIL Open Font License 1.1.
